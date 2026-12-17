@@ -14,3 +14,31 @@ data class DetailSiswa(
     val alamat : String = "",
     val telpon : String = ""
 )
+
+fun DetailSiswa.toDataSiswa(): Siswa {
+    return Siswa(
+        id = this.id,
+        nama = this.nama,
+        alamat = this.alamat,
+        telpon = this.telpon
+    )
+}
+
+fun Siswa.toDetailSiswa(): DetailSiswa {
+    return DetailSiswa(
+        id = this.id,
+        nama = this.nama,
+        alamat = this.alamat,
+        telpon = this.telpon
+    )
+}
+
+data class UIStateSiswa(
+    val detailSiswa: DetailSiswa,
+    val isEntryValid: Boolean
+)
+
+fun Siswa.toUiStateSiswa(isEntryValid: Boolean = false): UIStateSiswa = UIStateSiswa(
+    detailSiswa = this.toDetailSiswa(),
+    isEntryValid = isEntryValid
+    )
