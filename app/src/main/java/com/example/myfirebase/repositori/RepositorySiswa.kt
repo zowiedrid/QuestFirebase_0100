@@ -44,12 +44,12 @@ class FirebaseRepositorySiswa : RepositorySiswa {
         }
 
         val data = hashMapOf(
-            "id" to siswa.id,
+            "id" to (siswa.id.takeIf { it != 0L } ?: docRef.id.hashCode()),
             "nama" to siswa.nama,
             "alamat" to siswa.alamat,
             "telpon" to siswa.telpon
         )
-        docRef.set(data)
+        docRef.set(data).await()
     }
 
     override suspend fun getSatuSiswa(id: Long): Siswa? {
