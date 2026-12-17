@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "356820660812",
+    "project_id": "fitlog-3deb4",
+    "storage_bucket": "fitlog-3deb4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356820660812:android:1441eafd32682c4c513ae9",
+        "android_client_info": {
+          "package_name": "com.example.myfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbiKp224wegJmjjx2soXNM7o0fckaUfio"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
