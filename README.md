@@ -1,14 +1,15 @@
-# Pertemuan 13 - MyFirebase (Cloud Firestore)
+# Pertemuan 13 & 14 - MyFirebase (Cloud Firestore CRUD)
 
 Aplikasi Android untuk manajemen data siswa yang terhubung dengan Firebase Cloud Firestore menggunakan Jetpack Compose, ViewModel, dan Navigation Compose.
 
-## Fitur & Operasi
-- Menampilkan daftar data siswa dari Firebase Cloud Firestore (`HomeScreen`)
-- Navigasi dari halaman utama ke halaman tambah data siswa melalui Floating Action Button (`HostNavigasi`)
-- Validasi input form tambah siswa (Nama, Alamat, Telpon wajib diisi sebelum tombol `Submit` aktif)
-- Menambahkan data siswa baru ke koleksi `siswa` di Cloud Firestore (`EntrySiswaScreen`)
+## Fitur & Operasi CRUD
+- **Read (Home):** Menampilkan daftar data siswa dari koleksi `siswa` di Cloud Firestore (`HomeScreen`, `HomeViewModel`)
+- **Create (Entry):** Menambahkan data siswa baru dengan validasi form (`EntrySiswaScreen`, `EntryViewModel`)
+- **Detail:** Menampilkan detail data satu siswa berdasarkan ID (`DetailSiswaScreen`, `DetailViewModel`)
+- **Update (Edit):** Mengubah data siswa yang dipilih dan menyimpannya ke Cloud Firestore (`EditSiswaScreen`, `EditViewModel`)
+- **Delete (Hapus):** Menghapus data siswa dengan dialog konfirmasi (`DeleteConfirmationDialog`, `hapusSatuSiswa`)
 
-## Tangkapan Layar Hasil Running & Operasi
+## Tangkapan Layar Hasil Running & Operasi (Full Screen)
 
 ### 1. Halaman Utama (Home Screen)
 ![Home Screen](screenshot_home.png)
